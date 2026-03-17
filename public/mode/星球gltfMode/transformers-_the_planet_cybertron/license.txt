@@ -1,0 +1,11 @@
+Model Information:
+* title:	Transformers- The Planet Cybertron
+* source:	https://sketchfab.com/3d-models/transformers-the-planet-cybertron-c147c95ed56f49a4bd81e57c52984cda
+* author:	Dark (https://sketchfab.com/Cellr)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Transformers- The Planet Cybertron" (https://sketchfab.com/3d-models/transformers-the-planet-cybertron-c147c95ed56f49a4bd81e57c52984cda) by Dark (https://sketchfab.com/Cellr) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

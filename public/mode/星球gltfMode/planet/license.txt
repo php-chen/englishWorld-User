@@ -1,0 +1,11 @@
+Model Information:
+* title:	Planet
+* source:	https://sketchfab.com/3d-models/planet-a1494d5d4f2d40428ecf6ea93a2112fd
+* author:	dubson (https://sketchfab.com/dubson)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Planet" (https://sketchfab.com/3d-models/planet-a1494d5d4f2d40428ecf6ea93a2112fd) by dubson (https://sketchfab.com/dubson) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
